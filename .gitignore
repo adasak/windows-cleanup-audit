@@ -1,0 +1,22 @@
+# Local diagnostics and private drafts
+reports/
+snapshots/
+quarantine/
+private/
+*.log
+*.csv
+*.reg
+*.dmp
+*.evtx
+*.cer
+*.key
+*.pfx
+*.zip
+.env
+.env.*
+__pycache__/
+*.pyc
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

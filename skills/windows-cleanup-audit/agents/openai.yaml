@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows 清理审计"
+  short_description: "查明卸载残留的来源，分批确认并核对清理范围、恢复位置和实际释放空间"
+  default_prompt: "用 $windows-cleanup-audit 只读检查卸载残留，列出证据、风险和恢复办法，先不要修改。"
